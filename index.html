@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>IP工程中心 | 面向SoC的可复用IP平台</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="IP工程中心首页">
+        <span class="brand-mark">IP</span>
+        <span>
+          <strong>IP工程中心</strong>
+          <small>Reusable Silicon IP Center</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#portfolio">IP矩阵</a>
+        <a href="#flow">交付流程</a>
+        <a href="#quality">验证体系</a>
+        <a href="#contact">合作入口</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">面向高可靠SoC的一站式IP工程平台</p>
+          <h1>
+            <span>让核心IP从设计资产</span>
+            <span>变成可量产、可复用、</span>
+            <span>可验证的工程能力。</span>
+          </h1>
+          <p class="hero-text">
+            IP工程中心聚焦处理器、互连、接口、存储、安全与验证环境，提供从架构定义、RTL开发、FPGA原型到硅后支持的完整交付体系。
+          </p>
+          <div class="hero-actions" aria-label="主要操作">
+            <a class="button primary" href="#portfolio">查看IP能力</a>
+            <a class="button secondary" href="#flow">了解交付流程</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="芯片IP平台示意">
+          <canvas id="chipCanvas" width="920" height="720"></canvas>
+          <div class="signal-panel">
+            <span>IP reuse index</span>
+            <strong>92%</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="metrics" aria-label="中心指标">
+        <article>
+          <strong>40+</strong>
+          <span>可配置IP模块</span>
+        </article>
+        <article>
+          <strong>7nm-40nm</strong>
+          <span>多工艺适配经验</span>
+        </article>
+        <article>
+          <strong>ISO 26262</strong>
+          <span>安全关键流程对齐</span>
+        </article>
+        <article>
+          <strong>24h</strong>
+          <span>关键问题响应窗口</span>
+        </article>
+      </section>
+
+      <section class="section intro">
+        <div>
+          <p class="eyebrow">定位</p>
+          <h2>从“能用的模块”升级为“可托付的IP产品线”。</h2>
+        </div>
+        <p>
+          参考主流IC/IP公司的页面组织方式，本站将能力呈现拆成产品矩阵、工程流程、验证体系和场景方案四层，让客户能快速判断适配度，也让内部团队便于持续补充数据、案例和版本文档。
+        </p>
+      </section>
+
+      <section class="section" id="portfolio">
+        <div class="section-heading">
+          <p class="eyebrow">IP portfolio</p>
+          <h2>模块化IP能力矩阵</h2>
+        </div>
+        <div class="portfolio-grid">
+          <article class="ip-card accent-teal">
+            <span class="card-code">CPU</span>
+            <h3>处理器与控制子系统</h3>
+            <p>RISC-V内核、低功耗控制器、调试接口、启动ROM与异常管理单元。</p>
+          </article>
+          <article class="ip-card accent-blue">
+            <span class="card-code">BUS</span>
+            <h3>片上互连与NoC</h3>
+            <p>AXI/AHB/APB桥接、QoS仲裁、时钟域转换、带宽监控与安全隔离。</p>
+          </article>
+          <article class="ip-card accent-red">
+            <span class="card-code">I/O</span>
+            <h3>高速接口IP</h3>
+            <p>PCIe、USB、Ethernet、MIPI、SerDes控制逻辑与协议验证组件。</p>
+          </article>
+          <article class="ip-card accent-gold">
+            <span class="card-code">MEM</span>
+            <h3>存储与缓存系统</h3>
+            <p>DDR控制器适配、SRAM封装、Cache一致性、ECC与数据搬运引擎。</p>
+          </article>
+          <article class="ip-card accent-violet">
+            <span class="card-code">SEC</span>
+            <h3>安全与可信根</h3>
+            <p>安全启动、密钥管理、TRNG、加解密引擎、生命周期与防回滚策略。</p>
+          </article>
+          <article class="ip-card accent-green">
+            <span class="card-code">VER</span>
+            <h3>验证IP与参考平台</h3>
+            <p>UVM环境、形式验证约束、FPGA原型、软件驱动与参考集成工程。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section process" id="flow">
+        <div class="section-heading">
+          <p class="eyebrow">Delivery flow</p>
+          <h2>工程化交付流程</h2>
+        </div>
+        <div class="timeline">
+          <article>
+            <span>01</span>
+            <h3>需求与架构冻结</h3>
+            <p>明确PPA目标、协议版本、配置参数、工艺约束和SoC集成边界。</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>可配置RTL开发</h3>
+            <p>统一编码规范、参数模型、低功耗策略和CDC/RDC检查入口。</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>验证与原型闭环</h3>
+            <p>功能覆盖率、形式验证、仿真回归、FPGA bring-up和驱动联调同步推进。</p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>交付与硅后支持</h3>
+            <p>输出IP包、集成指南、约束文件、测试用例、版本说明和问题响应机制。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split" id="quality">
+        <div class="quality-copy">
+          <p class="eyebrow">Quality system</p>
+          <h2>把验证、文档和版本治理纳入同一条工程主线。</h2>
+          <p>
+            中心采用IP级质量门禁：每个版本必须通过规格审查、Lint/CDC/RDC、覆盖率目标、接口兼容性、参考集成和文档完整性检查后才能进入对外交付。
+          </p>
+        </div>
+        <div class="quality-list">
+          <div><span></span>版本基线与变更影响分析</div>
+          <div><span></span>协议一致性与互操作测试</div>
+          <div><span></span>功耗、时序、面积评估报告</div>
+          <div><span></span>安全审计与故障注入计划</div>
+          <div><span></span>客户集成问题知识库</div>
+        </div>
+      </section>
+
+      <section class="section applications">
+        <div class="section-heading">
+          <p class="eyebrow">Applications</p>
+          <h2>适配多类芯片工程场景</h2>
+        </div>
+        <div class="app-grid">
+          <article>
+            <h3>智能驾驶与工业控制</h3>
+            <p>强调确定性响应、功能安全、冗余链路与长期生命周期维护。</p>
+          </article>
+          <article>
+            <h3>AIoT与边缘计算</h3>
+            <p>强调低功耗、快速唤醒、传感器接口、轻量安全和软件栈易用性。</p>
+          </article>
+          <article>
+            <h3>数据中心与高速互连</h3>
+            <p>强调带宽扩展、协议兼容、QoS、可观测性和高可靠链路诊断。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div>
+          <p class="eyebrow">Co-build silicon platforms</p>
+          <h2>需要评估IP复用、定制开发或联合验证？</h2>
+          <p>准备好目标工艺、协议版本、PPA指标和量产计划，我们可以从架构评审开始。</p>
+        </div>
+        <a class="button primary" href="mailto:ip-center@example.com">联系IP工程中心</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>IP工程中心</span>
+      <span>Architecture · RTL · Verification · Integration · Silicon Support</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
